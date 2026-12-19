@@ -121,4 +121,12 @@ Message: NICE TRY
 Syndrome: 10
 Parity: 0
 Message: Double error
+
+Task5
+11100011 11100100 01000001
+01010100 00010010 10001011
+00001010 01001000 11100101
+Syndrome: 0
+Parity: 1
+Distance: 3
 ```

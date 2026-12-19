@@ -92,3 +92,17 @@ for word in (first, second):
     print("Syndrome:", syndrome(word))
     print("Parity:", parity(word))
     print("Message:", decode(word))
+
+
+print("\nTask5")
+word = second.copy()
+
+s = syndrome(word)
+word[s - 1] ^= 1
+
+print_word(word)
+print("Syndrome:", syndrome(word))
+print("Parity:", parity(word))
+
+distance = sum(a != b for a, b in zip(word, encoded))
+print("Distance:", distance)
